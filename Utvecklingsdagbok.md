@@ -1,4 +1,12 @@
-# 2019-03-28
+# 2019-04-11
+
+## Vad har jag gjort idag?
+Under veckan och idag har jag fixat så att man kan registrera en användare och logga in på sidan. Med detta har jag lagt till en authentification så att man inte kan surfa in på sidan utan att logga in först. Jag har skapat en post så man kan lägga upp produkter på sidan som är kopplade till användarens ID. Detta gör jag så att man kan senare enklare genomföra köpdelen av sidan. Under lektionen idag har jag med hjälp av david struktuerat så man ska kunna ladda upp bilder på sidan i samband med produkterna. Det gör att sidan tar från en temp fil och kopierar över filen till en pulic mapp med ett nytt namn för att sidan inte ska krrasha om två bilder med samma namn laddas upp. jag har också kollat på hur man ska bygga en sökmotor på sidan.
+## Vad har varit svårt?
+Svårt idag har varit att förstå exakt hur jag skulle strukturera sidans authentification samt hur exakt det fungerar att ladda upp en bild. med hjälp från david har jag idag mer förståelse över hur man gör för att ladda upp bilder samt hur authentificationen jag använde mig av fungerade. Jag har haft problem med hur jag ska strukuera min CSS på bäst sätt men också hur en sökmotor är uppbyggd. 
+## Vad ska jag göra till nästa gång?
+Nästa gång ska jag strukuera simpel CSS kod för att kunna lista produkterna på sidan samt koppla produkterna till profilsidan så en person ska kunna se och ändra i produkter hen har laddat upp på sidan. efter detta och om bilderna fungerar som de ska så ska jag börja kolla på hur en sökmotor fungerar och försöka strukuera ett sätt att kunna leta reda på key words i min data bas att utgå efter i sökningen . om det är tid över ska jag kolla exakt hur java scriptet ska utformas så jag kan skapa själva köp och sälj delen av sidan som är sjäva syftet.
+# 2019-04-04
 
 ## Vad har jag gjort idag?
 Idag har jag strukturerat mitt första er diagram utkast som jag lagt in på misc filen i projektet. Jag har byggt upp innloggnings sidan för hemsidan samt registrerings sidan och använt mig av en model.rb för att bättre strukturera min kod. Då jag mötte problem i hur jag skulle strukturera min registrerings sidan började jag bygga upp länkar för resten av sidan efter inloggning som home sidan där man ska kunna söka, lägga upp och köpa produkter. jag byggde också upp grunden för att lägga upp en produkt. 

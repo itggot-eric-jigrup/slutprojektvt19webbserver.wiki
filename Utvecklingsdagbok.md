@@ -1,11 +1,11 @@
 # 2019-04-25
 
 ## Vad har jag gjort idag?
-
+Jag har idag fått hjälp med att fixa så att sidan kan ta emot bilder och ladda upp bilder till databasen med ett nytt namn. Jag har använt mig av byebug för att förstå problemen och programmet krachar inte nu längre när en produkt läggs till. 
 ## Vad har varit svårt?
-
+Det har varit svårt att förstå var jag skulle hämta slut strängen till bilderna men med hjälp från david och en split kan jag nu börja introducera olika bildtyper utan restriction på hur många tecken identifikationen har.
 ## Vad ska jag göra till nästa gång?
-
+Jag ska börja med att lista alla produkterna och arbeta med en kundvagn som produker ska kunna läggas i innan de köps.
 # 2019-04-11
 
 ## Vad har jag gjort idag?

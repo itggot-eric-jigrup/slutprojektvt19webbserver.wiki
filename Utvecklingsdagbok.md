@@ -1,3 +1,11 @@
+# 2019-04-25
+
+## Vad har jag gjort idag?
+
+## Vad har varit svårt?
+
+## Vad ska jag göra till nästa gång?
+
 # 2019-04-11
 
 ## Vad har jag gjort idag?

@@ -1,3 +1,11 @@
+# 2019-05-02
+
+## Vad har jag gjort?
+På sidan kan man nu see produkter på home sidan och när en ny produkt lagts upp eller tas bort uppdateras detta. Jag har försökt göra så man kan lägga in produkter i en varukorg men det har inte fungerat då jag inte förstår hur det ska fungera.
+## Vad har varit svårt?
+Att förstå hur jag ska koppla mina databaser för att lägga till något i varukorgen och detta har ännu inte blivit löst.
+## Vad ska jag göra imorgon.
+Allt.
 # 2019-04-25
 
 ## Vad har jag gjort idag?

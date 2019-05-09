@@ -1,3 +1,19 @@
+# 2019-05-09
+
+## Vad har jag gjort
+Jag har gått igenom mitt dokument och dokumenterat vad funktionerna gör på ett troligen korrekt sätt.
+## Vad har varit svårt
+Där jag inte hade exempel på hur jag skulle komentera satt jag fast tills jag fick hjälp över hur jag borde hantera det. detta var saker som min bild uppladdning och funktionerna som visade separata saker på redan existerande sidor som produkterna i home. 
+## Vad ska jag gör till nästa gång
+Jag ska fixa till så att hela sidan är säker och ger meddelanden om fel så jag kan fullfölja mina kommentarer och kunna fokusera på hur jag kan optimera sidan.
+# 2019-05-03
+
+## Vad har jag gjort
+Jag har fixat så att man kan ha en varukorg som användare och att man kan lägga till produkter i korgen samt ta bort saker från korgen och börjat göra så att min sida inte krashar utan hanterar errors. Den har också börjat kunna ge meddelanden till dig om vad som du gjort fel som orsakade en crash.
+## Vad har varit svårt
+Att förstå mig på hur jag skulle koppla model och appen för att slippa göra redirects i min model.rb. 
+## Vad ska jag gör till nästa gång
+Jag ska försöka bygga upp mer gates på sidan så att användaren vet vad som gick fel varje gång och göra den mer hack säker.
 # 2019-05-02
 
 ## Vad har jag gjort?
